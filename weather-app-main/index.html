@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Weather app</title>
+  </head>
+  <body>
+    <header>
+      <!-- logo -->
+      <div class="logo">
+        <img src="./assets/images/logo.svg" alt="logo image" />
+      </div>
+      <!-- unit -->
+      <div class="units">
+        <div class="icon">
+          <img src="./assets/images/icon-units.svg" alt="units icon" />
+        </div>
+        <span>Units</span>
+        <div class="icon dropdown">
+          <img src="./assets/images/icon-dropdown.svg" alt="dropdown icon" />
+        </div>
+      </div>
+    </header>
+    <main>
+      <h1>How's the sky looking today?</h1>
+
+      <section class="search">
+        <!-- input -->
+        <div class="search-input">
+          <div class="search-icon">
+            <img src="./assets/images/icon-search.svg" alt="search icon" />
+          </div>
+          <input type="text" placeholder="Search for a place..." />
+        </div>
+        <!-- button -->
+        <button>Search</button>
+      </section>
+
+      <section class="main-content">
+        <section class="weather-section">
+          <div class="weather">
+            <div class="weather-bg">
+              <img
+                src="./assets/images/bg-today-small.svg"
+                alt="mobile weather bg"
+                class="weather-bg-mobile"
+              />
+              <img
+                src="./assets/images/bg-today-large.svg"
+                alt="desktop weather bg"
+                class="weather-bg-desktop"
+              />
+            </div>
+            <div class="weather-desc">
+              <div class="weather-title">
+                <h2>Berlin, Germany</h2>
+                <p>Tuesday, Aug 5, 2025</p>
+              </div>
+              <div class="weather-deg">
+                <div class="weather-icon">
+                  <img src="./assets/images/icon-sunny.webp" alt="" />
+                </div>
+                <h3>68 &deg;</h3>
+              </div>
+            </div>
+          </div>
+          <div class="weather-elements">
+            <div class="box">
+              <p>Feels Like</p>
+              <h4>64 &deg;</h4>
+            </div>
+            <div class="box">
+              <p>Humidity</p>
+              <h4>46 &percnt;</h4>
+            </div>
+            <div class="box">
+              <p>Wind</p>
+              <h4>9 mph</h4>
+            </div>
+            <div class="box">
+              <p>Precipation</p>
+              <h4>0 in</h4>
+            </div>
+          </div>
+          <div class="forecast">
+            <p class="daily-forecast">Daily Forecast</p>
+            <div class="weather-forcast">
+              <div class="forecast-box">
+                <div class="day">
+                  <p>Tue</p>
+                  <div>
+                    <img src="./assets/images/icon-rain.webp" alt="" />
+                  </div>
+                </div>
+                <div class="forecast-digit">
+                  <span>68&deg;</span>
+                  <span>57&deg;</span>
+                </div>
+              </div>
+              <div class="forecast-box">
+                <div class="day">
+                  <p>Wed</p>
+                  <div>
+                    <img src="./assets/images/icon-drizzle.webp" alt="" />
+                  </div>
+                </div>
+                <div class="forecast-digit">
+                  <span>70&deg;</span>
+                  <span>59&deg;</span>
+                </div>
+              </div>
+              <div class="forecast-box">
+                <div class="day">
+                  <p>Thur</p>
+                  <div>
+                    <img src="./assets/images/icon-sunny.webp" alt="" />
+                  </div>
+                </div>
+                <div class="forecast-digit">
+                  <span>75&deg;</span>
+                  <span>57&deg;</span>
+                </div>
+              </div>
+              <div class="forecast-box">
+                <div class="day">
+                  <p>Fri</p>
+                  <div>
+                    <img src="./assets/images/icon-partly-cloudy.webp" alt="" />
+                  </div>
+                </div>
+                <div class="forecast-digit">
+                  <span>77&deg;</span>
+                  <span>55&deg;</span>
+                </div>
+              </div>
+              <div class="forecast-box">
+                <div class="day">
+                  <p>Sat</p>
+                  <div>
+                    <img src="./assets/images/icon-storm.webp" alt="" />
+                  </div>
+                </div>
+                <div class="forecast-digit">
+                  <span>70&deg;</span>
+                  <span>59&deg;</span>
+                </div>
+              </div>
+              <div class="forecast-box">
+                <div class="day">
+                  <p>Sun</p>
+                  <div>
+                    <img src="./assets/images/icon-snow.webp" alt="" />
+                  </div>
+                </div>
+                <div class="forecast-digit">
+                  <span>70&deg;</span>
+                  <span>61&deg;</span>
+                </div>
+              </div>
+              <div class="forecast-box">
+                <div class="day">
+                  <p>Mon</p>
+                  <div>
+                    <img src="./assets/images/icon-fog.webp" alt="" />
+                  </div>
+                </div>
+                <div class="forecast-digit">
+                  <span>75&deg;</span>
+                  <span>59&deg;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="time-cast">
+            <div class="timecast-header">
+              <h5>Hourly forecast</h5>
+              <div class="day-selection">
+                <div>
+                  <p>Tuesday</p>
+                </div>
+                <div>
+                  <img src="./assets/images/icon-dropdown.svg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="cast">
+              <div class="duration-cast">
+                <div class="durationcast-container">
+                  <div class="cloud-duration">
+                    <img src="./assets/images/icon-overcast.webp" alt="" />
+                    <p>3 PM</p>
+                  </div>
+                  <!-- <div> -->
+                  <!-- </div> -->
+                  <div>
+                    <h5>68&deg;</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="duration-cast">
+                <div class="durationcast-container">
+                  <div class="cloud-duration">
+                    <img src="./assets/images/icon-partly-cloudy.webp" alt="" />
+                    <p>4 PM</p>
+                  </div>
+                  <!-- <div> -->
+                  <!-- </div> -->
+                  <div>
+                    <h5>68&deg;</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="duration-cast">
+                <div class="durationcast-container">
+                  <div class="cloud-duration">
+                    <img src="./assets/images/icon-sunny.webp" alt="" />
+                    <p>5 PM</p>
+                  </div>
+                  <!-- <div> -->
+                  <!-- </div> -->
+                  <div>
+                    <h5>68&deg;</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="duration-cast">
+                <div class="durationcast-container">
+                  <div class="cloud-duration">
+                    <img src="./assets/images/icon-overcast.webp" alt="" />
+                    <p>6 PM</p>
+                  </div>
+                  <!-- <div> -->
+                  <!-- </div> -->
+                  <div>
+                    <h5>68&deg;</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="duration-cast">
+                <div class="durationcast-container">
+                  <div class="cloud-duration">
+                    <img src="./assets/images/icon-snow.webp" alt="" />
+                    <p>7 PM</p>
+                  </div>
+                  <!-- <div> -->
+                  <!-- </div> -->
+                  <div>
+                    <h5>68&deg;</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="duration-cast">
+                <div class="durationcast-container">
+                  <div class="cloud-duration">
+                    <img src="./assets/images/icon-fog.webp" alt="" />
+                    <p>8 PM</p>
+                  </div>
+                  <!-- <div> -->
+                  <!-- </div> -->
+                  <div>
+                    <h5>68&deg;</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="duration-cast">
+                <div class="durationcast-container">
+                  <div class="cloud-duration">
+                    <img src="./assets/images/icon-snow.webp" alt="" />
+                    <p>9 PM</p>
+                  </div>
+                  <!-- <div> -->
+                  <!-- </div> -->
+                  <div>
+                    <h5>68&deg;</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="duration-cast">
+                <div class="durationcast-container">
+                  <div class="cloud-duration">
+                    <img src="./assets/images/icon-overcast.webp" alt="" />
+                    <p>10 PM</p>
+                  </div>
+                  <!-- <div> -->
+                  <!-- </div> -->
+                  <div>
+                    <h5>68&deg;</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- script -->
+    <script src="app.js"></script>
+  </body>
+</html>

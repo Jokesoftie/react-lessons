@@ -1,0 +1,36 @@
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.counter {
+  box-shadow: 1px 1px 8px lightgray;
+  padding: 1rem;
+  border-radius: 8px;
+  width: fit-content;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  text-align: center;
+}
+
+.counter button {
+  border: none;
+  width: 100px;
+  padding: 0.4rem;
+  margin-right: 1rem;
+  font-size: 20px;
+  border-radius: 10px;
+}
+
+button:last-child {
+  margin-right: 0;
+}
+
+form {
+  display: flex;
+  align-items: center;
+}
